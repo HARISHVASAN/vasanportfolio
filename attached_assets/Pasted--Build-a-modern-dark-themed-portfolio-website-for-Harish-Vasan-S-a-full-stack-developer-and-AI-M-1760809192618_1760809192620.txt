@@ -1,0 +1,150 @@
+🚀 Build a modern, dark-themed portfolio website for Harish Vasan S, a full-stack developer and AI/ML engineer.
+It should be inspired by Dennis Snellenberg’s portfolio (https://dennissnellenberg.com/
+) but completely unique, with futuristic motion, strong typography, and clean transitions.
+
+Tech Stack:
+
+React + Vite
+
+Tailwind CSS
+
+Framer Motion for animations
+
+Typewriter-effect for text
+
+Optional: Three.js or Spline embed for 3D hero visuals
+
+Goals & Feel:
+
+Smooth, cinematic scrolling
+
+High contrast dark palette (#0b0f14 background, accent #7C3AED)
+
+Minimalist typography (Inter or Satoshi font)
+
+Strong emphasis on animation and interactivity
+
+Mobile-responsive
+
+Unique Features (Not a clone):
+
+AI-coded Hero Section:
+
+Dynamic “code terminal” typing out his tagline
+
+Typewriter cycling roles: Full-Stack Developer | AI Engineer | DevOps Enthusiast
+
+3D or parallax background (use Spline embed if easier)
+
+Play button for optional AI-voice greeting (placeholder audio)
+
+Projects Section:
+
+Pull data from a local projects.js file
+
+Interactive glowing cards with hover animations
+
+Include project name, short description, stack, GitHub link, live link
+
+Projects to include:
+
+Smart India Hackathon – Patta Digitization
+
+AI Timetable Generator
+
+AI-Powered UPI Fraud Detection
+
+Automated Linux Backup System
+
+Portfolio Website
+
+Skills “Tech Universe” Section:
+
+Circular orbits with each planet representing a skill (React, Node, Python, etc.)
+
+On hover, orbit pauses and skill info glows
+
+Experience & Education Timeline:
+
+Animated vertical timeline with Framer Motion
+
+Data from the following:
+
+Sri Sairam Engineering College, Chennai (2023 – 2027)
+
+Advantage Pro / Vectra Technosoft Pvt Ltd, SDE Intern (June – July 2025)
+
+Smart India Hackathon 2025 Finalist
+
+Certifications & Achievements:
+
+RHCSA (Expected Dec 2025)
+
+InnovestHack 2025 – Shortlisted Finalist
+
+Smart India Hackathon Finalist
+
+Command Palette:
+
+Add a small “Ctrl + K” command palette to jump between sections (use kbar library)
+
+Contact Section:
+
+Glass-morphism card with form (name, email, message)
+
+Social icons (LinkedIn, GitHub, Email)
+
+Resume download button linking to /public/resume.pdf
+
+Brand Content (use in site):
+
+Name: Harish Vasan S
+
+Location: Villupuram, Tamil Nadu
+
+Email: sharishvasan@gmail.com
+
+GitHub: https://github.com/HARISHVASAN
+
+LinkedIn: https://linkedin.com/in/harishvasan-98945shv
+
+Portfolio (old): https://harishvasan.github.io/portfolio-site
+
+Tagline: “Building the bridge between AI and Human Efficiency.”
+
+Requirements:
+
+Dark-themed responsive design
+
+Smooth scroll and lazy-loaded sections
+
+Animations should trigger on scroll
+
+Lighthouse score > 90
+
+Include meta tags for SEO and Open Graph
+
+Deliverables Expected from AI:
+
+Folder structure (src/components, src/data, src/pages, etc.)
+
+Tailwind configuration and setup
+
+Complete code for all components (Hero, Projects, Skills, Timeline, Contact, NavBar, Footer, CommandPalette)
+
+Example projects.js and skills.js data
+
+App.jsx routing and smooth-scroll layout
+
+Instructions for local run (npm install, npm run dev) and deployment on Vercel
+
+⚡ Bonus (if possible):
+
+Add subtle particle cursor trail
+
+Ambient background audio toggle (off by default)
+
+Animate section entrances with staggered delays
+
+🎯 Summary:
+Build a unique, high-performance React portfolio that showcases Harish Vasan S as a Full-Stack Developer + AI Engineer + DevOps Specialist — with advanced motion, strong visuals, and professional polish ready for deployment.
