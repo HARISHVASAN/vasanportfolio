@@ -42,14 +42,14 @@ export const timelineData: TimelineItem[] = [
   {
     id: "achievement-sih-2025",
     type: "achievement",
-    title: "Smart India Hackathon 2025 Finalist",
+    title: "Smart India Hackathon 2025 Participant",
     organization: "Government of India",
     location: "National",
     period: "2025",
-    description: "Selected as finalist among thousands of teams nationwide for innovative Patta Digitization solution.",
+    description: "Participated in the prestigious national-level hackathon, developing an innovative Patta Digitization solution among thousands of teams nationwide.",
     highlights: [
       "Developed AI-powered land record digitization system",
-      "Presented solution to government officials and industry experts",
+      "Submitted a comprehensive solution for evaluation by government and industry experts",
       "Demonstrated technical excellence and problem-solving skills"
     ]
   },
